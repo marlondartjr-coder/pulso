@@ -1,0 +1,1 @@
+Pulso: suba todos os arquivos desta pasta para o repositório do GitHub (index.html, manifest.webmanifest, sw.js e os 3 ícones).
